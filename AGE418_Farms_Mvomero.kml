@@ -1,0 +1,124 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<kml xmlns="http://www.opengis.net/kml/2.2">
+<Document id="root_doc">
+<Schema name="dakawa_mvomero_mtibwa__age418_farm_utm" id="dakawa_mvomero_mtibwa__age418_farm_utm">
+	<SimpleField name="fid" type="float"></SimpleField>
+	<SimpleField name="timestamp" type="string"></SimpleField>
+	<SimpleField name="begin" type="string"></SimpleField>
+	<SimpleField name="tessellate" type="int"></SimpleField>
+	<SimpleField name="Farm_ID" type="string"></SimpleField>
+	<SimpleField name="Area_ha" type="float"></SimpleField>
+	<SimpleField name="Area_acres" type="float"></SimpleField>
+	<SimpleField name="Longitude" type="float"></SimpleField>
+	<SimpleField name="Latitude" type="float"></SimpleField>
+	<SimpleField name="Selection_Rationale" type="string"></SimpleField>
+	<SimpleField name="District" type="string"></SimpleField>
+	<SimpleField name="Ward" type="string"></SimpleField>
+	<SimpleField name="Farm_Name" type="string"></SimpleField>
+	<SimpleField name="Imagery_Date" type="string"></SimpleField>
+</Schema>
+<Folder><name>dakawa_mvomero_mtibwa__age418_farm_utm</name>
+  <Placemark id="dakawa_mvomero_mtibwa__age418_farm_utm.1">
+	<Style><LineStyle><color>ff0000ff</color></LineStyle><PolyStyle><fill>0</fill></PolyStyle></Style>
+	<ExtendedData><SchemaData schemaUrl="#dakawa_mvomero_mtibwa__age418_farm_utm">
+		<SimpleData name="fid">1</SimpleData>
+		<SimpleData name="tessellate">1</SimpleData>
+		<SimpleData name="Farm_ID">F06</SimpleData>
+		<SimpleData name="Area_ha">2.20200687352726</SimpleData>
+		<SimpleData name="Area_acres">5.44127805270873</SimpleData>
+		<SimpleData name="Longitude">37.4169566973523</SimpleData>
+		<SimpleData name="Latitude">-6.31469198668465</SimpleData>
+		<SimpleData name="Selection_Rationale">Pending verification</SimpleData>
+		<SimpleData name="District">Mvomero</SimpleData>
+		<SimpleData name="Ward">Mvomero</SimpleData>
+		<SimpleData name="Farm_Name">F06_Mvomero</SimpleData>
+	</SchemaData></ExtendedData>
+      <Polygon><outerBoundaryIs><LinearRing><coordinates>37.4158379787009,-6.31516621963211,0 37.4181443301825,-6.31502238716474,0 37.4179580574086,-6.31421699215347,0 37.4158979821509,-6.31433051620768,0 37.4158379787009,-6.31516621963211,0</coordinates></LinearRing></outerBoundaryIs></Polygon>
+  </Placemark>
+  <Placemark id="dakawa_mvomero_mtibwa__age418_farm_utm.2">
+	<Style><LineStyle><color>ff0000ff</color></LineStyle><PolyStyle><fill>0</fill></PolyStyle></Style>
+	<ExtendedData><SchemaData schemaUrl="#dakawa_mvomero_mtibwa__age418_farm_utm">
+		<SimpleData name="fid">2</SimpleData>
+		<SimpleData name="tessellate">1</SimpleData>
+		<SimpleData name="Farm_ID">F05</SimpleData>
+		<SimpleData name="Area_ha">2.1037158920505</SimpleData>
+		<SimpleData name="Area_acres">5.19839572263135</SimpleData>
+		<SimpleData name="Longitude">37.4118151005661</SimpleData>
+		<SimpleData name="Latitude">-6.3177263771963</SimpleData>
+		<SimpleData name="Selection_Rationale">Pending verification</SimpleData>
+		<SimpleData name="District">Mvomero</SimpleData>
+		<SimpleData name="Ward">Mvomero</SimpleData>
+		<SimpleData name="Farm_Name">F05_Mvomero</SimpleData>
+	</SchemaData></ExtendedData>
+      <Polygon><outerBoundaryIs><LinearRing><coordinates>37.411273838493,-6.3185428241547,0 37.4123504314303,-6.31850745728321,0 37.4123567805014,-6.31691345107172,0 37.4112810300006,-6.31694132621767,0 37.411273838493,-6.3185428241547,0</coordinates></LinearRing></outerBoundaryIs></Polygon>
+  </Placemark>
+  <Placemark id="dakawa_mvomero_mtibwa__age418_farm_utm.3">
+	<Style><LineStyle><color>ff0000ff</color></LineStyle><PolyStyle><fill>0</fill></PolyStyle></Style>
+	<ExtendedData><SchemaData schemaUrl="#dakawa_mvomero_mtibwa__age418_farm_utm">
+		<SimpleData name="fid">3</SimpleData>
+		<SimpleData name="tessellate">1</SimpleData>
+		<SimpleData name="Farm_ID">F04</SimpleData>
+		<SimpleData name="Area_ha">2.58524848968522</SimpleData>
+		<SimpleData name="Area_acres">6.38828880910322</SimpleData>
+		<SimpleData name="Longitude">37.564173516425</SimpleData>
+		<SimpleData name="Latitude">-6.390772393935</SimpleData>
+		<SimpleData name="Selection_Rationale">Pending verification</SimpleData>
+		<SimpleData name="District">Mvomero</SimpleData>
+		<SimpleData name="Ward">Dakawa</SimpleData>
+		<SimpleData name="Farm_Name">F04_Dakawa</SimpleData>
+	</SchemaData></ExtendedData>
+      <Polygon><outerBoundaryIs><LinearRing><coordinates>37.5637276233295,-6.39196047769024,0 37.5646384303309,-6.39193321213795,0 37.564611142877,-6.38963533567232,0 37.5637334413378,-6.38953157313583,0 37.5637276233295,-6.39196047769024,0</coordinates></LinearRing></outerBoundaryIs></Polygon>
+  </Placemark>
+  <Placemark id="dakawa_mvomero_mtibwa__age418_farm_utm.4">
+	<Style><LineStyle><color>ff0000ff</color></LineStyle><PolyStyle><fill>0</fill></PolyStyle></Style>
+	<ExtendedData><SchemaData schemaUrl="#dakawa_mvomero_mtibwa__age418_farm_utm">
+		<SimpleData name="fid">4</SimpleData>
+		<SimpleData name="tessellate">1</SimpleData>
+		<SimpleData name="Farm_ID">F03</SimpleData>
+		<SimpleData name="Area_ha">2.42297725785351</SimpleData>
+		<SimpleData name="Area_acres">5.98730782082068</SimpleData>
+		<SimpleData name="Longitude">37.5632790932918</SimpleData>
+		<SimpleData name="Latitude">-6.38562379013629</SimpleData>
+		<SimpleData name="Selection_Rationale">Pending verification</SimpleData>
+		<SimpleData name="District">Mvomero</SimpleData>
+		<SimpleData name="Ward">Dakawa</SimpleData>
+		<SimpleData name="Farm_Name">F03_Dakawa</SimpleData>
+	</SchemaData></ExtendedData>
+      <Polygon><outerBoundaryIs><LinearRing><coordinates>37.562830977424,-6.38453539653974,0 37.5628143249798,-6.38670718023356,0 37.5637365703216,-6.3867015753799,0 37.5637355650435,-6.38453705776275,0 37.562830977424,-6.38453539653974,0</coordinates></LinearRing></outerBoundaryIs></Polygon>
+  </Placemark>
+  <Placemark id="dakawa_mvomero_mtibwa__age418_farm_utm.5">
+	<Style><LineStyle><color>ff0000ff</color></LineStyle><PolyStyle><fill>0</fill></PolyStyle></Style>
+	<ExtendedData><SchemaData schemaUrl="#dakawa_mvomero_mtibwa__age418_farm_utm">
+		<SimpleData name="fid">5</SimpleData>
+		<SimpleData name="tessellate">1</SimpleData>
+		<SimpleData name="Farm_ID">F02</SimpleData>
+		<SimpleData name="Area_ha">6.48990915866159</SimpleData>
+		<SimpleData name="Area_acres">16.0369164572735</SimpleData>
+		<SimpleData name="Longitude">37.6399296875285</SimpleData>
+		<SimpleData name="Latitude">-6.17955860658468</SimpleData>
+		<SimpleData name="Selection_Rationale">Pending verification</SimpleData>
+		<SimpleData name="District">Mvomero</SimpleData>
+		<SimpleData name="Ward">Mtibwa</SimpleData>
+		<SimpleData name="Farm_Name">F02_Mtibwa</SimpleData>
+	</SchemaData></ExtendedData>
+      <Polygon><outerBoundaryIs><LinearRing><coordinates>37.6411207073056,-6.1807268819155,0 37.6412699574593,-6.17855853600803,0 37.638700252516,-6.17850777102537,0 37.6385226624667,-6.18042114145563,0 37.6411207073056,-6.1807268819155,0</coordinates></LinearRing></outerBoundaryIs></Polygon>
+  </Placemark>
+  <Placemark id="dakawa_mvomero_mtibwa__age418_farm_utm.6">
+	<Style><LineStyle><color>ff0000ff</color></LineStyle><PolyStyle><fill>0</fill></PolyStyle></Style>
+	<ExtendedData><SchemaData schemaUrl="#dakawa_mvomero_mtibwa__age418_farm_utm">
+		<SimpleData name="fid">6</SimpleData>
+		<SimpleData name="tessellate">1</SimpleData>
+		<SimpleData name="Farm_ID">F01</SimpleData>
+		<SimpleData name="Area_ha">3.96464074834306</SimpleData>
+		<SimpleData name="Area_acres">9.7968416675638</SimpleData>
+		<SimpleData name="Longitude">37.639553944486</SimpleData>
+		<SimpleData name="Latitude">-6.18538391959973</SimpleData>
+		<SimpleData name="Selection_Rationale">Pending verification</SimpleData>
+		<SimpleData name="District">Mvomero</SimpleData>
+		<SimpleData name="Ward">Mtibwa</SimpleData>
+		<SimpleData name="Farm_Name">F01_Mtibwa</SimpleData>
+	</SchemaData></ExtendedData>
+      <Polygon><outerBoundaryIs><LinearRing><coordinates>37.6382251241291,-6.18600220264806,0 37.6407553784804,-6.18603902968041,0 37.6409119958331,-6.18479472941374,0 37.6383570606293,-6.18470564698039,0 37.6382251241291,-6.18600220264806,0</coordinates></LinearRing></outerBoundaryIs></Polygon>
+  </Placemark>
+</Folder>
+</Document></kml>
